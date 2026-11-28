@@ -2,6 +2,22 @@
 
 Pedido de Jhony: aprovechar el aviso que llega por cada yapeo para que Moca lo reciba sola y lo concilie con lo que anota el dueño. Esto es un **análisis**, no una decisión: lo abierto está en `pendientes.md`. No está en `v1-real.md` ni en `prototipo-v1.md`, así que es alcance nuevo.
 
+## Decisión del 28-11-2026: después de Play Store
+
+Jhony lo deja para después. Los pilotos ya preguntan por los avisos que salen al instalar el APK y si la app «abre puertas traseras»; el acceso a notificaciones es el permiso que más asusta y, fuera de la tienda, trae dos trabas medidas en TVSamGo:
+
+- **Play Protect bloqueó la instalación** de «Puente Yape» por pedir acceso a notificaciones: hubo que apagarlo un minuto para instalar.
+- En Android 13 o más, el permiso sale en gris («Configuración restringida») y se destraba a mano.
+
+Cuando entre:
+
+- Con Moca ya en Play Store.
+- **Opcional y apagado por defecto**: nunca al instalar; solo cuando el dueño toque algo como «Conectar mis yapeos», con la explicación antes del permiso (qué lee, qué descarta sin leer, cómo se apaga).
+- **Como ayuda, no como fuente de verdad**: puede faltar un yapeo (recibido sin red, teléfono que duerme la app, Yape sin sesión), así que no hace falta el servicio permanente ni el vigía de «Puente Yape».
+- Se reutiliza de `tvsamgo-puente-yape/` el oyente, el filtro por app y por frase («te envió un pago»), el barrido de la barra y sus pruebas. En Moca no hace falta servidor, secreto ni latido: se guarda en el teléfono y sube con la sincronización.
+- Antes de publicar, revisar qué exige Google Play a una app que lee notificaciones con datos de pagos.
+- Tamaño estimado: unas 4 entregas. Plin, después (el paquete de Interbank nunca se confirmó en un celular).
+
 ## Lo que ya se midió (en TVSamGo, septiembre de 2026)
 
 TVSamGo concilia los yapeos de la empresa con el correo del BCP y con la notificación de Yape (su app «Puente Yape»). Lo medido allí vale para Moca:

@@ -111,7 +111,7 @@ Cada informe muestra qué parte de sus cifras es A/B y qué parte es C/D.
 
 **Caja y resultados son distintos.** Cada movimiento guarda la fecha del comprobante y su estado de pago (pagado, pendiente, parcial). De ahí salen el flujo de caja, los resultados y las cuentas pendientes.
 
-**Inventario.** Las compras cuentan como gasto del mes. En comercios, el cierre mensual pregunta de forma opcional cuánta mercadería queda; quien responde obtiene una ganancia más fiel y quien no, recibe la advertencia de Moca.
+**Inventario.** (Desde el 28-11-2026 hay un análisis más amplio, aceptado como dirección: ver `inventario.md`.) Las compras cuentan como gasto del mes. En comercios, el cierre mensual pregunta de forma opcional cuánta mercadería queda; quien responde obtiene una ganancia más fiel y quien no, recibe la advertencia de Moca.
 
 ## Moca, el agente
 

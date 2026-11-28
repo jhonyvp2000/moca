@@ -17,9 +17,16 @@ Decisiones abiertas al 10 de octubre de 2026. Cuando una se cierre, se anota aqu
 - ~~«Lo que te deben»~~: entrega 42 (09-11-2026). Mejoras pedidas por Jhony para después: ~~cobros y pagos en partes~~ (entrega 44, 10-11-2026); ~~recordarle al cliente por WhatsApp lo que debe~~ (entrega 45, 10-11-2026; ~~guardar su celular y «Le recordaste el…»~~, entrega 53; ~~recordatorios automáticos~~: Moca avisa al dueño a quién recordarle, entrega 54, 11-11-2026); ~~vender a crédito por voz~~ (entrega 49, 10-11-2026; ~~unir «Cobré el fiado» a la deuda de esa persona~~, entrega 50); ~~vender a crédito desde «Anotar la venta de hoy»~~ (entrega 52, 11-11-2026).
 - Pasar el pago con Mercado Pago (entrega 32) de la API de Preferences a la API de Orders. Al crear la aplicación «moca» (05-11-2026), el panel avisa que Preferences «será descontinuada pronto»; Mercado Pago dice que sigue con soporte, sin funciones nuevas, y no da fecha. Conviene hacerlo a la vez en Moca y en TVSamGo, que usan la misma API.
 
+## Control de mercadería (análisis del 28-11-2026, `inventario.md`)
+
+- ~~En qué plan entra y qué pasa en «solo anotar»~~: el nivel A para todos, lo demás del Full; en «solo anotar» se cuenta sin avisos (28-11-2026).
+- ~~El orden de las entregas~~: ver `inventario.md` (28-11-2026). Cada parte lleva su plan antes de programar.
+- El nivel A está aprobado y anotado en `inventario.md` (28-11-2026): falta que Jhony diga cuándo se empieza.
+- Preguntar a los pilotos «¿cómo sabes qué te falta comprar?» antes de empezar la lista de productos.
+
 ## Yapes automáticos (análisis del 11-11-2026, `yape-automatico.md`)
 
-- Si entra en la V1 o queda para después: no está en `v1-real.md` ni en `prototipo-v1.md`.
+- ~~Si entra en la V1 o queda para después~~: queda para después de publicar en Play Store, opcional y apagado por defecto (28-11-2026).
 - La vía: leer la notificación de Yape en el teléfono (recomendada), el correo del BCP reenviado a un webhook (solo ve los yapeos que vienen de otro banco) o ambas.
 - Prueba antes de programar, con el Yape de Jhony: el texto actual de la notificación (de BCP a BCP y desde otro banco) y si el permiso de notificaciones se destraba con el APK.
 - Solo Yape, o también Plin y las billeteras de otros bancos.
