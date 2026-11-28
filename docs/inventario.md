@@ -33,12 +33,24 @@ Restaurantes y comida al paso solo usan el nivel A (su inventario son insumos y 
 
 **La ganancia sale del nivel A, no de la lista corta.** La venta del día incluye todos los productos y la lista solo unos cuantos: la lista sirve para saber qué falta, no cuánto se gana.
 
+## Orden de construcción (aprobado el 28-11-2026)
+
+1. **Nivel A:** la mercadería que queda, en soles, y con ella la ganancia. Para todos los planes.
+2. **Lista y conteo:** productos, conteo, mínimo y «Qué comprar». Sirve sola, sin tocar las compras, y muestra si el dueño de verdad cuenta.
+3. **Compras con productos:** «Escribirlo» y voz primero, la foto con sus líneas después.
+4. Costos y margen, merma y diferencias, venta con producto.
+
+Con todas las mejoras son unas 10 a 12 entregas. Los pasos 2 en adelante son del plan **Full**.
+
 ## La lista de productos
 
 - Es del dueño y con sus palabras («Cerveza Pilsen, caja»). Los nombres de las facturas no crean productos solos.
 - Cada producto tiene una unidad de control y cuánto trae la caja o el saco; se pregunta una vez. Las cantidades aceptan decimales (arroz por kilo, queso por peso).
 - Cada producto puede tener un mínimo («avísame cuando queden 2 cajas») y un precio de venta.
 - El día que se activa un producto se pone cuánto hay: es el punto de partida.
+- **Al crear un producto solo se pide el nombre y cuánto hay.** Lo demás se pregunta cuando hace falta: la caja al leer la primera factura, el precio de venta cuando se quiera ver el margen.
+- **El mínimo lo propone Moca** después de dos o tres conteos, con el ritmo ya conocido: «De cerveza se te van unas 6 cajas por semana. ¿Te aviso cuando queden 2?».
+- Dos productos repetidos se pueden unir, y uno se puede dejar de controlar sin perder su historia.
 - Moca propone una lista inicial según el rubro y lo que más se compró.
 - Apagado por defecto: lo activa el dueño, y solo se ofrece a los rubros con mercadería.
 
@@ -77,6 +89,9 @@ El dueño elige por producto. Al inicio, todos por conteo.
 - **Un conteo se guarda como «el día tal había 14»**, no como una resta: así dos teléfonos sin señal no se pisan.
 - **Stock negativo:** Moca no bloquea la venta; guarda y pregunta después.
 - **Roles:** el ayudante puede contar y anotar mermas, pero no ve costos, ganancia ni las diferencias del conteo. Las diferencias solo las ve el dueño.
+- **El conteo pendiente se ve en el Inicio**, como una ficha junto a «Te deben» y «Debes»: no depende de la notificación.
+- **En «solo anotar»** se puede seguir contando, pero sin avisos.
+- La Demo trae mercadería de ejemplo, y el informe de uso (`npm run uso-pilotos`) cuenta cuántos negocios cuentan y cada cuánto.
 - **Moca nunca calcula:** el stock, el ritmo y los avisos salen de la capa de datos; los avisos los disparan reglas.
 
 ## Lo que recibe el dueño
