@@ -26,7 +26,7 @@ Decisiones abiertas al 10 de octubre de 2026. Cuando una se cierre, se anota aqu
 
 ## Yapes automáticos (análisis del 11-11-2026, `yape-automatico.md`)
 
-- Si entra en la V1 o queda para después: no está en `v1-real.md` ni en `prototipo-v1.md`.
+- ~~Si entra en la V1 o queda para después~~: queda para después de publicar en Play Store, opcional y apagado por defecto (28-11-2026).
 - La vía: leer la notificación de Yape en el teléfono (recomendada), el correo del BCP reenviado a un webhook (solo ve los yapeos que vienen de otro banco) o ambas.
 - Prueba antes de programar, con el Yape de Jhony: el texto actual de la notificación (de BCP a BCP y desde otro banco) y si el permiso de notificaciones se destraba con el APK.
 - Solo Yape, o también Plin y las billeteras de otros bancos.
