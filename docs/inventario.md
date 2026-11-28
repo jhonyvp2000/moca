@@ -42,6 +42,43 @@ Restaurantes y comida al paso solo usan el nivel A (su inventario son insumos y 
 
 Con todas las mejoras son unas 10 a 12 entregas. Los pasos 2 en adelante son del plan **Full**.
 
+## Nivel A: plan aprobado, sin programar (28-11-2026)
+
+Jhony aprobó el plan y pidió dejarlo anotado: **no se programa hasta que él lo pida.**
+
+**Qué verá el dueño**
+
+- **La pregunta.** Al terminar el mes, en Informes (vista Mes) sale una tarjeta: «¿Cuánta mercadería te quedó al cierre de noviembre? Pon lo que te costó, aunque sea aproximado». Un solo monto; se puede corregir después.
+- **La ganancia.** Cuando hay respuesta, el informe del mes suma un bloque: «En noviembre ganaste S/ 1,840» (o «perdiste»), con su desglose.
+- **La plata parada.** «Tienes S/ 6,200 en mercadería».
+- **El flujo de caja no se toca**: sigue siendo lo principal y cuadra con el saldo. La ganancia es un bloque aparte, solo para quien respondió; quien no responde ve lo de hoy, con la advertencia actual.
+
+**Cómo se calcula**
+
+Ganancia = lo vendido − lo que costó la mercadería que salió − los gastos del negocio.
+
+- Lo vendido: por el día de la venta, incluido lo fiado.
+- Lo que costó la mercadería que salió: la que había al empezar, más la comprada en el mes (incluida la que se debe), menos la que quedó.
+- Gastos del negocio: lo que no es mercadería (luz, alquiler, sueldos).
+- No entran lo que el dueño retiró para sí, lo que puso de su bolsillo ni los ajustes del arqueo.
+
+Lo calculan la app y el servidor con la misma regla, con su prueba de paridad.
+
+**Entregas** (una semana entre las dos; los números se confirman al empezar)
+
+| Entrega | Qué trae |
+|---|---|
+| 103 | La pregunta y su respuesta: se guarda en el teléfono, sube al servidor (migración nueva), se puede corregir y queda en la bitácora |
+| 104 | La ganancia y la plata parada en el informe del mes, el PDF, el Excel y «Pregúntale a Moca»; la Demo con un mes respondido y el informe de uso con quién responde. Hay que publicar el servidor |
+
+**Decisiones**
+
+1. La mercadería se pone **al costo** (lo que le costó al dueño), no a precio de venta.
+2. **El primer mes**, una segunda pregunta opcional: «¿Y cuánto tenías al empezar el mes?». Sin ella, la ganancia aparece desde el mes siguiente.
+3. **Responde el dueño**; la ven el dueño y el contador. El encargado y el ayudante, no.
+4. Se llama **«Ganancia aproximada»**.
+5. Se pregunta a **todos los rubros menos Servicios y Transporte**, que no tienen mercadería: a ellos la ganancia les sale directo, sin pregunta. Esto cambia en parte lo del 29-10-2026 («Moca muestra flujo de caja, no ganancia»): el flujo de caja se queda y la ganancia se suma.
+
 ## La lista de productos
 
 - Es del dueño y con sus palabras («Cerveza Pilsen, caja»). Los nombres de las facturas no crean productos solos.

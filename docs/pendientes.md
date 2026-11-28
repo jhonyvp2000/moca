@@ -21,6 +21,7 @@ Decisiones abiertas al 10 de octubre de 2026. Cuando una se cierre, se anota aqu
 
 - ~~En qué plan entra y qué pasa en «solo anotar»~~: el nivel A para todos, lo demás del Full; en «solo anotar» se cuenta sin avisos (28-11-2026).
 - ~~El orden de las entregas~~: ver `inventario.md` (28-11-2026). Cada parte lleva su plan antes de programar.
+- El nivel A está aprobado y anotado en `inventario.md` (28-11-2026): falta que Jhony diga cuándo se empieza.
 - Preguntar a los pilotos «¿cómo sabes qué te falta comprar?» antes de empezar la lista de productos.
 
 ## Yapes automáticos (análisis del 11-11-2026, `yape-automatico.md`)
