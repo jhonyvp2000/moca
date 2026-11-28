@@ -59,6 +59,7 @@ El análisis, el diseño y los mockups se hacen en Claude chat, que ya no escrib
 | `docs/prueba-varios-telefonos.md` | Guion de la prueba con dos o tres teléfonos (entrega 23) |
 | `docs/guiones-videos.md` | Guiones de los 7 videos cortos de tutoría |
 | `docs/guia-piloto/` | Para conseguir pilotos: la guía de instalación de una hoja (imagen, PDF y Word), el guion de la visita, los mensajes de seguimiento, la hoja para el contador y la oferta de 3 meses gratis |
+| `docs/inventario.md` | Control de mercadería: análisis aceptado como dirección (lista corta, entradas leídas por Moca, salidas por conteo). Nada programado todavía |
 | `docs/pendientes.md` | Decisiones abiertas |
 | `docs/pagina-web.md` | La página de venta en mocanegocios.com: análisis, estructura, píxeles y cookies, y lo que falta para Play Store |
 | `docs/guia-google-play.md` | Puesta en marcha del cobro con Google Play: la cuenta de servicio, Render, las 12 suscripciones, los avisos por Pub/Sub y la prueba de punta a punta |
